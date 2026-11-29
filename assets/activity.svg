@@ -178,7 +178,7 @@
   <g class="fadeUp">
     <rect x="22" y="22" width="4" height="18" rx="2" fill="url(#accentGrad)"/>
     <text x="36" y="37" class="cardTitle">CONTRIBUTION ACTIVITY</text>
-    <text x="618" y="36" text-anchor="end" class="cardSub">365 NGÀY · 29/11 · 07:33</text>
+    <text x="618" y="36" text-anchor="end" class="cardSub">365 NGÀY · 29/11 · 15:41</text>
   </g>
   <g class="fadeUp" style="animation-delay:0.10s">
     <rect x="22" y="58" width="184" height="52" rx="12" fill="#0B1B2B" stroke="#17334F" stroke-opacity=".8"/>
@@ -259,9 +259,7 @@
   </g>
   <text x="341.3" y="224" text-anchor="middle" class="fMono" style="font-size:8px;fill:#5C7590;letter-spacing:.3px">T2</text>
   <g class="fadeUp" style="animation-delay:0.32s">
-    <rect x="370.9" y="203" width="26.0" height="4.1" rx="6.0" fill="url(#barGradV)" opacity="1">
-      <animate attributeName="height" from="0" to="4.1" dur=".9s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-      <animate attributeName="y" from="208" to="203.9" dur=".9s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="370.9" y="204" width="26.0" height="4.0" rx="6.0" fill="#17334F" opacity=".7">
     </rect>
   </g>
   <text x="383.9" y="224" text-anchor="middle" class="fMono" style="font-size:8px;fill:#5C7590;letter-spacing:.3px">T3</text>
@@ -297,7 +295,7 @@
   </g>
   <g class="fadeUp" style="animation-delay:.7s">
     <circle cx="26" cy="242" r="3" fill="#38BDF8" class="pulse"/>
-    <text x="36" y="245" class="footNote">Đếm từ lịch contribution thật của GitHub · cập nhật 29/11 · 07:33</text>
+    <text x="36" y="245" class="footNote">Đếm từ lịch contribution thật của GitHub · cập nhật 29/11 · 15:41</text>
   </g>
-<!-- data:c982db99f39b -->
+<!-- data:e9231ec7ec07 -->
 </svg>
