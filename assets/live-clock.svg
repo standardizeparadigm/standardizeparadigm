@@ -280,22 +280,22 @@
   </g>
   <g class="fadeUp" style="animation-delay:.24s">
     <circle cx="122" cy="140" r="95" fill="none" stroke="#38BDF8" stroke-opacity=".16" stroke-width="3"/>
-    <path d="M122 45A95 95 0 1 1 27.29 132.58" fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
-    <circle cx="27.29" cy="132.58" r="3.4" fill="#7DD3FC">
+    <path d="M122 45A95 95 0 0 1 134.45 234.18" fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+    <circle cx="134.45" cy="234.18" r="3.4" fill="#7DD3FC">
       <animate attributeName="r" values="2.6;4.4;2.6" dur="3.2s" repeatCount="indefinite"/>
     </circle>
   </g>
-  <g transform="rotate(188.500 122 140)">
-    <g class="hourHand" style="--cx:122px;--cy:140px;animation-delay:-22674.636s">
+  <g transform="rotate(344.500 122 140)">
+    <g class="hourHand" style="--cx:122px;--cy:140px;animation-delay:-41392.579s">
       <rect x="119" y="107" width="6" height="40" rx="3" fill="#E8F4FF"/>
     </g>
   </g>
-  <g transform="rotate(107.464 122 140)">
-    <g class="minHand" style="--cx:122px;--cy:140px;animation-delay:-1074.636s">
+  <g transform="rotate(179.258 122 140)">
+    <g class="minHand" style="--cx:122px;--cy:140px;animation-delay:-1792.579s">
       <rect x="120" y="93" width="4" height="56" rx="2" fill="#7DD3FC" fill-opacity=".78"/>
     </g>
   </g>
-  <g class="secHand" style="--cx:122px;--cy:140px;animation-delay:-54.636s">
+  <g class="secHand" style="--cx:122px;--cy:140px;animation-delay:-52.579s">
     <path d="M122 152V80" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" filter="url(#glow)"/>
     <circle cx="122" cy="80" r="4.5" fill="#7DD3FC"/>
     <circle cx="122" cy="152" r="2.6" fill="#38BDF8" fill-opacity=".8"/>
@@ -304,117 +304,117 @@
   <circle cx="122" cy="140" r="2" fill="#FFFFFF"/>
   <g class="fadeUp" style="animation-delay:.2s">
     <text x="244" y="74" class="clockLabel">GIỜ VIỆT NAM</text>
-    <text x="616" y="74" text-anchor="end" class="cardSub">cập nhật 18:17</text>
+    <text x="616" y="74" text-anchor="end" class="cardSub">cập nhật 11:29</text>
   <g class="fadeUp" style="animation-delay:.2s">
     <g class="liveHour" text-anchor="end" fill="url(#titleGrad)">
-      <text class="clockTime" x="308" y="124" style="animation-delay:20525.4s">00</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:24125.4s">01</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:27725.4s">02</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:31325.4s">03</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:34925.4s">04</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:38525.4s">05</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:42125.4s">06</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:45725.4s">07</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:49325.4s">08</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:52925.4s">09</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:56525.4s">10</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:60125.4s">11</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:63725.4s">12</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:67325.4s">13</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:70925.4s">14</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:74525.4s">15</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:78125.4s">16</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:81725.4s">17</text>
-      <text class="clockTime nowSlot" x="308" y="124" style="animation-delay:-1074.6s">18</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:2525.4s">19</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:6125.4s">20</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:9725.4s">21</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:13325.4s">22</text>
-      <text class="clockTime" x="308" y="124" style="animation-delay:16925.4s">23</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:45007.4s">00</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:48607.4s">01</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:52207.4s">02</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:55807.4s">03</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:59407.4s">04</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:63007.4s">05</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:66607.4s">06</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:70207.4s">07</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:73807.4s">08</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:77407.4s">09</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:81007.4s">10</text>
+      <text class="clockTime nowSlot" x="308" y="124" style="animation-delay:-1792.6s">11</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:1807.4s">12</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:5407.4s">13</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:9007.4s">14</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:12607.4s">15</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:16207.4s">16</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:19807.4s">17</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:23407.4s">18</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:27007.4s">19</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:30607.4s">20</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:34207.4s">21</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:37807.4s">22</text>
+      <text class="clockTime" x="308" y="124" style="animation-delay:41407.4s">23</text>
     </g>
     <text class="clockTime" x="316" y="124" text-anchor="middle" fill="url(#accentGrad)">:</text>
     <g class="liveMin" text-anchor="start" fill="url(#titleGrad)">
-      <text class="clockTime" x="324" y="124" style="animation-delay:2525.4s">00</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2585.4s">01</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2645.4s">02</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2705.4s">03</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2765.4s">04</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2825.4s">05</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2885.4s">06</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2945.4s">07</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3005.4s">08</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3065.4s">09</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3125.4s">10</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3185.4s">11</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3245.4s">12</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3305.4s">13</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3365.4s">14</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3425.4s">15</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:3485.4s">16</text>
-      <text class="clockTime nowSlot" x="324" y="124" style="animation-delay:-54.6s">17</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:5.4s">18</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:65.4s">19</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:125.4s">20</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:185.4s">21</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:245.4s">22</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:305.4s">23</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:365.4s">24</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:425.4s">25</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:485.4s">26</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:545.4s">27</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:605.4s">28</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:665.4s">29</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:725.4s">30</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:785.4s">31</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:845.4s">32</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:905.4s">33</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:965.4s">34</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1025.4s">35</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1085.4s">36</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1145.4s">37</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1205.4s">38</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1265.4s">39</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1325.4s">40</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1385.4s">41</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1445.4s">42</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1505.4s">43</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1565.4s">44</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1625.4s">45</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1685.4s">46</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1745.4s">47</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1805.4s">48</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1865.4s">49</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1925.4s">50</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:1985.4s">51</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2045.4s">52</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2105.4s">53</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2165.4s">54</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2225.4s">55</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2285.4s">56</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2345.4s">57</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2405.4s">58</text>
-      <text class="clockTime" x="324" y="124" style="animation-delay:2465.4s">59</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1807.4s">00</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1867.4s">01</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1927.4s">02</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1987.4s">03</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2047.4s">04</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2107.4s">05</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2167.4s">06</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2227.4s">07</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2287.4s">08</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2347.4s">09</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2407.4s">10</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2467.4s">11</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2527.4s">12</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2587.4s">13</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2647.4s">14</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2707.4s">15</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2767.4s">16</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2827.4s">17</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2887.4s">18</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:2947.4s">19</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3007.4s">20</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3067.4s">21</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3127.4s">22</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3187.4s">23</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3247.4s">24</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3307.4s">25</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3367.4s">26</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3427.4s">27</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:3487.4s">28</text>
+      <text class="clockTime nowSlot" x="324" y="124" style="animation-delay:-52.6s">29</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:7.4s">30</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:67.4s">31</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:127.4s">32</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:187.4s">33</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:247.4s">34</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:307.4s">35</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:367.4s">36</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:427.4s">37</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:487.4s">38</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:547.4s">39</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:607.4s">40</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:667.4s">41</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:727.4s">42</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:787.4s">43</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:847.4s">44</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:907.4s">45</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:967.4s">46</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1027.4s">47</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1087.4s">48</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1147.4s">49</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1207.4s">50</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1267.4s">51</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1327.4s">52</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1387.4s">53</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1447.4s">54</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1507.4s">55</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1567.4s">56</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1627.4s">57</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1687.4s">58</text>
+      <text class="clockTime" x="324" y="124" style="animation-delay:1747.4s">59</text>
     </g>
   </g>
-    <text x="244" y="148" class="clockDate">Thứ Năm · 10/12/2026</text>
+    <text x="244" y="148" class="clockDate">Thứ Sáu · 11/12/2026</text>
   </g>
   <g class="fadeUp" style="animation-delay:.3s">
-    <rect x="244" y="160" width="120" height="24" rx="12" fill="#0B1B2B" fill-opacity=".85" stroke="#0EA5E9" stroke-opacity=".85"/>
+    <rect x="244" y="160" width="126" height="24" rx="12" fill="#0B1B2B" fill-opacity=".85" stroke="#0EA5E9" stroke-opacity=".85"/>
     <circle cx="258" cy="172" r="3.4" fill="#7DD3FC" class="pulse"/>
-    <text x="270" y="176" class="clockBig">Chào buổi tối</text>
-<mask id="moonBite" maskUnits="userSpaceOnUse" x="378.8" y="161.0" width="22" height="22"><rect x="378.8" y="161.0" width="22" height="22" fill="#FFFFFF"/><circle cx="394.4" cy="169.6" r="5.0" fill="#000000"/></mask><circle cx="389.8" cy="172.0" r="6.4" fill="#7DD3FC" mask="url(#moonBite)"/>
+    <text x="270" y="176" class="clockBig">Chào buổi trưa</text>
+<g stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" fill="none"><circle cx="396.4" cy="172" r="4.2"/><path d="M403.40 172.00L406.40 172.00"/><path d="M401.35 176.95L403.47 179.07"/><path d="M396.40 179.00L396.40 182.00"/><path d="M391.45 176.95L389.33 179.07"/><path d="M389.40 172.00L386.40 172.00"/><path d="M391.45 167.05L389.33 164.93"/><path d="M396.40 165.00L396.40 162.00"/><path d="M401.35 167.05L403.47 164.93"/></g>
   </g>
   <g class="fadeUp" style="animation-delay:.4s">
     <text x="244" y="206" class="footNote" style="letter-spacing:1.1px">NGÀY HÔM NAY ĐÃ TRÔI</text>
-    <text x="616" y="206" text-anchor="end" class="legendValue">76%</text>
-    <text x="570" y="206" text-anchor="end" class="footNote" style="letter-spacing:.6px;fill:#5C7590">còn 5g43</text>
+    <text x="616" y="206" text-anchor="end" class="legendValue">48%</text>
+    <text x="570" y="206" text-anchor="end" class="footNote" style="letter-spacing:.6px;fill:#5C7590">còn 12g31</text>
     <rect x="244" y="212" width="372" height="8" rx="4" fill="#0B1B2B" fill-opacity=".6"/>
-    <rect x="244" y="212" width="283.4" height="8" rx="4" fill="url(#barGrad)">
-      <animate attributeName="width" from="0" to="283.4" dur="1.3s" begin=".3s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="244" y="212" width="178.0" height="8" rx="4" fill="url(#barGrad)">
+      <animate attributeName="width" from="0" to="178.0" dur="1.3s" begin=".3s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
       <animate attributeName="opacity" values=".75;1;.75" dur="3.4s" repeatCount="indefinite"/>
     </rect>
-    <circle cx="527.4" cy="216" r="5" fill="#7DD3FC" filter="url(#glow)" class="pulse"/>
-    <circle cx="527.4" cy="216" r="6" fill="none" stroke="#7DD3FC" stroke-width="1.4" opacity="0">
+    <circle cx="422.0" cy="216" r="5" fill="#7DD3FC" filter="url(#glow)" class="pulse"/>
+    <circle cx="422.0" cy="216" r="6" fill="none" stroke="#7DD3FC" stroke-width="1.4" opacity="0">
       <animate attributeName="r" values="6;17" dur="2.9s" begin=".6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values=".65;0" dur="2.9s" begin=".6s" repeatCount="indefinite"/>
     </circle>
@@ -423,5 +423,5 @@
     <circle cx="244" cy="242" r="3" fill="#38BDF8" class="pulse"/>
     <text x="254" y="245" class="footNote">Kim và số tự chạy bằng CSS · vẽ lại mỗi 5 phút</text>
   </g>
-<!-- data:cbbca7464ddb -->
+<!-- data:5f7cf4240695 -->
 </svg>
