@@ -180,7 +180,7 @@
   <g class="fadeUp">
     <rect x="22" y="22" width="4" height="18" rx="2" fill="url(#accentGrad)"/>
     <text x="36" y="37" class="cardTitle">GITHUB STATS</text>
-    <text x="618" y="36" text-anchor="end" class="cardSub">CẬP NHẬT 22/12 · 23:41</text>
+    <text x="618" y="36" text-anchor="end" class="cardSub">CẬP NHẬT 23/12 · 04:55</text>
   </g>
   <g clip-path="url(#cardBody)">
     <rect x="0" y="-40" width="640" height="30" fill="url(#sheenGrad)" opacity=".26" class="scan" style="animation-duration:9s"/>
@@ -262,5 +262,5 @@
     <circle cx="26" cy="242" r="3" fill="#38BDF8" class="pulse"/>
     <text x="36" y="245" class="footNote">Dữ liệu thật từ GitHub API · ảnh nằm trong repo nên không bao giờ rate-limit</text>
   </g>
-<!-- data:b9ab15eb28f1 -->
+<!-- data:0a328ae97076 -->
 </svg>
